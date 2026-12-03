@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apk-truth"
+version = "0.1.0"
+description = "Local-first Android APK static inventory and transparency tool"
+requires-python = ">=3.10"
+license = {text = "All Rights Reserved"}
+authors = [{name = "Error_404"}]
+
+[project.scripts]
+apktruth = "apk_truth.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
