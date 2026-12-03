@@ -1,5 +1,7 @@
 # APK Truth
 
+[![Tests](https://github.com/solve-error404/apk-truth/actions/workflows/tests.yml/badge.svg)](https://github.com/solve-error404/apk-truth/actions/workflows/tests.yml)
+
 **Android App Transparency Platform**  
 Building security. Solving problems.  
 Created by **Error_404** — GitHub: **solve-error404**.
